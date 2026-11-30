@@ -3,13 +3,14 @@
 Aggregate counts of observed cyber threat activity affecting organisations in India, across
 23 industry verticals. Published monthly by BitScore Cybertech LLP.
 
-**Three editions in this snapshot:**
+**Editions in this snapshot: 4**
 
 | Edition | Window | Cadence | Counted incidents |
 |---------|--------|---------|-------------------|
 | `2026-08` (baseline) | 30 May – 30 Aug 2026 | quarterly | 36 |
-| `2026-09` | 31 Aug – 30 Sep 2026 | monthly | 67 |
+| `2026-09` | 31 Aug – 30 Sept 2026 | monthly | 67 |
 | `2026-10` | 1 Oct – 1 Nov 2026 | monthly | 55 |
+| `2026-11` | 1 Nov – 30 Nov 2026 | monthly | 42 |
 
 ## Files
 
@@ -17,7 +18,7 @@ Aggregate counts of observed cyber threat activity affecting organisations in In
 |------|------------|
 | `india-threat-scorecard-YYYY-MM.json` | One edition: window, totals, all 23 verticals with counts by category, ransomware counts by group, notes. |
 | `india-threat-scorecard-YYYY-MM.csv` | The same edition, one row per vertical. Categories as `name:count`, pipe-separated. |
-| `india-threat-scorecard-all-editions.csv` | The three edition CSVs stacked, for loading in one read. |
+| `india-threat-scorecard-all-editions.csv` | Every edition's CSV stacked, for loading in one read. |
 | `schema.json` | JSON Schema for an edition. |
 
 ## How to read it
@@ -42,9 +43,10 @@ Aggregate counts of observed cyber threat activity affecting organisations in In
 
 ## This is a dated snapshot
 
-Snapshot taken **10 November 2026**, holding the editions to October 2026. A new edition is
+Snapshot taken **30 November 2026**, holding the editions to November 2026. A new edition is
 published at the start of each month:
 
 - Live page: https://www.bitscore.in/reports/india-threat-scorecard
 - Latest edition as JSON: https://www.bitscore.in/scorecard/latest.json
 - All open data from BitScore: https://www.bitscore.in/data
+- Cite as: BitScore Cybertech LLP, India Cyber Threat Scorecard, https://doi.org/10.5281/zenodo.24098163

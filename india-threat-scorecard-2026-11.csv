@@ -1,0 +1,24 @@
+edition,window_start,window_end,vertical,incidents,band,categories
+2026-11,2026-11-01,2026-11-30,Aerospace/Defense,0,none,
+2026-11,2026-11-01,2026-11-30,Business Services,2,active,Underground Activity:2
+2026-11,2026-11-01,2026-11-30,Consumer Goods,2,active,Ransomware:2
+2026-11,2026-11-01,2026-11-30,Credit Union,0,none,
+2026-11,2026-11-01,2026-11-30,Education,8,elevated,Ransomware:3|Data Breach:3|Underground Activity:2
+2026-11,2026-11-01,2026-11-30,Energy/Resources,0,none,
+2026-11,2026-11-01,2026-11-30,Engineering,1,watch,Ransomware:1
+2026-11,2026-11-01,2026-11-30,Finance,2,active,Data Breach:2
+2026-11,2026-11-01,2026-11-30,Food Production,1,watch,Data Breach:1
+2026-11,2026-11-01,2026-11-30,Government/Politics,1,watch,Data Breach:1
+2026-11,2026-11-01,2026-11-30,Healthcare/Wellness,3,elevated,Ransomware:2|Underground Activity:1
+2026-11,2026-11-01,2026-11-30,Insurance,1,watch,Data Breach:1
+2026-11,2026-11-01,2026-11-30,Legal,0,none,
+2026-11,2026-11-01,2026-11-30,Manufacturing,7,elevated,Ransomware:5|Data Breach:1|Underground Activity:1
+2026-11,2026-11-01,2026-11-30,Media/Entertainment,0,none,
+2026-11,2026-11-01,2026-11-30,Nonprofit/NGO,0,none,
+2026-11,2026-11-01,2026-11-30,Real Estate,0,none,
+2026-11,2026-11-01,2026-11-30,Retail,0,none,
+2026-11,2026-11-01,2026-11-30,Technology,5,elevated,Ransomware:2|Data Breach:2|Malware And Hacking:1
+2026-11,2026-11-01,2026-11-30,Telecommunications,0,none,
+2026-11,2026-11-01,2026-11-30,Tourism/Hospitality,5,elevated,Ransomware:3|Underground Activity:2
+2026-11,2026-11-01,2026-11-30,Transportation,2,active,Ransomware:1|Data Breach:1
+2026-11,2026-11-01,2026-11-30,Utilities,2,active,Ransomware:1|Data Breach:1
