@@ -1,0 +1,24 @@
+edition,window_start,window_end,vertical,incidents,band,categories
+2026-12,2026-12-01,2026-12-31,Aerospace/Defense,0,none,
+2026-12,2026-12-01,2026-12-31,Business Services,3,elevated,Ransomware:1|Data Breach:1|Underground Activity:1
+2026-12,2026-12-01,2026-12-31,Consumer Goods,9,elevated,Ransomware:4|Data Breach:5
+2026-12,2026-12-01,2026-12-31,Credit Union,0,none,
+2026-12,2026-12-01,2026-12-31,Education,6,elevated,Data Breach:4|Underground Activity:1|Hacktivism:1
+2026-12,2026-12-01,2026-12-31,Energy/Resources,3,elevated,Ransomware:1|Data Breach:1|Hacktivism:1
+2026-12,2026-12-01,2026-12-31,Engineering,1,watch,Ransomware:1
+2026-12,2026-12-01,2026-12-31,Finance,9,elevated,Data Breach:7|Underground Activity:1|Hacktivism:1
+2026-12,2026-12-01,2026-12-31,Food Production,0,none,
+2026-12,2026-12-01,2026-12-31,Government/Politics,4,elevated,Data Breach:1|Underground Activity:2|APTs:1
+2026-12,2026-12-01,2026-12-31,Healthcare/Wellness,3,elevated,Ransomware:2|Data Breach:1
+2026-12,2026-12-01,2026-12-31,Insurance,1,watch,Underground Activity:1
+2026-12,2026-12-01,2026-12-31,Legal,1,watch,Ransomware:1
+2026-12,2026-12-01,2026-12-31,Manufacturing,5,elevated,Ransomware:3|Data Breach:1|Underground Activity:1
+2026-12,2026-12-01,2026-12-31,Media/Entertainment,1,watch,Ransomware:1
+2026-12,2026-12-01,2026-12-31,Nonprofit/NGO,0,none,
+2026-12,2026-12-01,2026-12-31,Real Estate,1,watch,Ransomware:1
+2026-12,2026-12-01,2026-12-31,Retail,1,watch,Ransomware:1
+2026-12,2026-12-01,2026-12-31,Technology,3,elevated,Ransomware:1|Data Breach:2
+2026-12,2026-12-01,2026-12-31,Telecommunications,2,active,Ransomware:1|Hacktivism:1
+2026-12,2026-12-01,2026-12-31,Tourism/Hospitality,1,watch,Ransomware:1
+2026-12,2026-12-01,2026-12-31,Transportation,1,watch,Data Breach:1
+2026-12,2026-12-01,2026-12-31,Utilities,1,watch,Underground Activity:1

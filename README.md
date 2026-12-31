@@ -3,7 +3,7 @@
 Aggregate counts of observed cyber threat activity affecting organisations in India, across
 23 industry verticals. Published monthly by BitScore Cybertech LLP.
 
-**Editions in this snapshot: 4**
+**Editions in this snapshot: 5**
 
 | Edition | Window | Cadence | Counted incidents |
 |---------|--------|---------|-------------------|
@@ -11,6 +11,7 @@ Aggregate counts of observed cyber threat activity affecting organisations in In
 | `2026-09` | 31 Aug – 30 Sept 2026 | monthly | 67 |
 | `2026-10` | 1 Oct – 1 Nov 2026 | monthly | 55 |
 | `2026-11` | 1 Nov – 30 Nov 2026 | monthly | 42 |
+| `2026-12` | 1 Dec – 31 Dec 2026 | monthly | 56 |
 
 ## Files
 
@@ -43,7 +44,7 @@ Aggregate counts of observed cyber threat activity affecting organisations in In
 
 ## This is a dated snapshot
 
-Snapshot taken **30 November 2026**, holding the editions to November 2026. A new edition is
+Snapshot taken **31 December 2026**, holding the editions to December 2026. A new edition is
 published at the start of each month:
 
 - Live page: https://www.bitscore.in/reports/india-threat-scorecard
